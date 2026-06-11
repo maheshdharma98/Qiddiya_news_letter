@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qiddiya – Important Update</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #ddd0f0;
+      font-family: 'Proxima Nova', 'ProximaNova', Montserrat, 'Trebuchet MS', Arial, sans-serif;
+      color: #1a1a2e;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .email-wrapper {
+      background-color: #ddd0f0;
+      padding: 36px 16px 52px;
+      min-height: 100vh;
+    }
+
+    .email-card {
+      background: linear-gradient(135deg,
+        #e4d3f3  0%,
+        #e7d9f3  20%,
+        #eae0f2  40%,
+        #ede2ec  55%,
+        #f2e2e3  70%,
+        #ede8ef  85%,
+        #e9e8f0  100%
+      );
+      max-width: 640px;
+      margin: 0 auto;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 8px 48px rgba(60, 40, 100, 0.18);
+    }
+
+    /* ══════════════════════════════
+       HEADER
+    ══════════════════════════════ */
+    .header {
+      background: transparent;
+      padding: 22px 26px 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      position: relative;
+      min-height: 120px;
+    }
+
+    .logo-img {
+      width: 100px;
+      height: auto;
+      display: block;
+    }
+
+    /* deco image pinned to top-right corner, partially cropped */
+    .header-deco-img {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 175px;
+      height: auto;
+      display: block;
+    }
+
+    .important-badge {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: #241850;
+      text-transform: uppercase;
+      /* sits at bottom-right, next to where deco image ends */
+      padding-right: 10px;
+    }
+
+    /* thin divider */
+    .header-divider {
+      height: 1px;
+      background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(140, 120, 190, 0.7) 25%,
+        rgba(140, 120, 190, 0.7) 75%,
+        transparent 100%
+      );
+      margin: 0 26px;
+    }
+
+    /* ══════════════════════════════
+       HERO  — lighter overlay vs rest of card
+    ══════════════════════════════ */
+    .hero {
+      background: transparent;
+      padding: 28px 32px 0;
+      display: flex;
+      align-items: flex-end;
+      gap: 66px;
+    }
+
+    .hero-figure {
+      flex: 0 0 158px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      align-self: flex-end;
+    }
+
+    .character-img {
+      width: 158px;
+      height: auto;
+      display: block;
+    }
+
+    .hero-text {
+      flex: 1;
+      align-self: flex-start;
+      padding: 14px 0 24px;
+    }
+
+    .eyebrow {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: #5c3db8;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-headline {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 38px;
+      line-height: 1.28;
+      color: #1a1020;
+      font-weight: 400;
+    }
+
+    .hero-headline strong { font-weight: 700; }
+
+    /* ══════════════════════════════
+       BODY  — transparent, gradient shows
+    ══════════════════════════════ */
+    .body-content {
+      background: transparent;
+      padding: 28px 32px 0;
+    }
+
+    .greeting {
+      font-size: 14px;
+      color: #1a1020;
+      margin-bottom: 16px;
+    }
+
+    .para-with-icon {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      margin-bottom: 20px;
+    }
+
+    .para-left { flex: 1; }
+
+    .body-para {
+      font-size: 13.5px;
+      line-height: 1.78;
+      color: #1e1830;
+      text-align: left;
+    }
+
+    .lock-illustration {
+      flex: 0 0 155px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lock-img {
+      width: 155px;
+      height: auto;
+      display: block;
+    }
+
+    .body-para-full {
+      font-size: 13.5px;
+      line-height: 1.78;
+      color: #1e1830;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+
+    /* ══════════════════════════════
+       HIGHLIGHT BOX  — white card
+    ══════════════════════════════ */
+    .highlight-box {
+      background: rgba(255, 255, 255, 0.5);
+      border: 1px solid #c8b8e8;
+      border-left: 4px solid #6b40cc;
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin: 0 32px 32px;
+    }
+
+    .highlight-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .icon-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .icon-img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+    }
+
+    .highlight-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      color: #6040c0;
+      text-transform: uppercase;
+    }
+
+    .highlight-body {
+      font-size: 13.5px;
+      line-height: 1.78;
+      color: #2c2840;
+      text-align: left;
+    }
+
+    /* ══════════════════════════════
+       CLOSING  — transparent
+    ══════════════════════════════ */
+    .closing {
+      background: transparent;
+      padding: 0 32px 36px;
+    }
+
+    .closing-para {
+      font-size: 13.5px;
+      line-height: 1.78;
+      color: #1e1830;
+      text-align: left;
+      margin-bottom: 16px;
+    }
+
+    .sign-off {
+      font-size: 13.5px;
+      color: #1e1830;
+      margin-bottom: 3px;
+    }
+
+    .sign-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #1a1020;
+    }
+
+    /* ══════════════════════════════
+       FOOTER  — transparent
+    ══════════════════════════════ */
+    .footer-divider {
+      height: 1px;
+      background: rgba(140, 120, 180, 0.35);
+      margin: 0 26px;
+    }
+
+    .footer {
+      background: transparent;
+      padding: 20px 32px 32px;
+    }
+
+    .footer-legal {
+      font-size: 11px;
+      line-height: 1.7;
+      color: #6a5a82;
+      margin-bottom: 10px;
+    }
+
+    .footer-copy {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+
+    /* ══════════════════════════════
+       MOBILE  ≤ 480px
+    ══════════════════════════════ */
+    @media (max-width: 480px) {
+      body, .email-wrapper { background-color: #ddd0f0; padding: 0; }
+      .email-card { border-radius: 0; box-shadow: none; }
+
+      /* Header */
+      .header { padding: 16px 16px 12px; min-height: 90px; }
+      .header-divider { margin: 0 16px; }
+      .logo-img { width: 78px; }
+      .header-deco-img { width: 110px; }
+      .important-badge { font-size: 8px; letter-spacing: 1.8px; padding-right: 6px; }
+
+      /* Hero — keep side-by-side, just smaller */
+      .hero { padding: 18px 16px 0; gap: 14px; }
+      .hero-figure { flex: 0 0 100px; }
+      .character-img { width: 100px; }
+      .hero-text { padding: 10px 0 20px; }
+      .eyebrow { font-size: 8.5px; letter-spacing: 2px; margin-bottom: 8px; }
+      .hero-headline { font-size: 31px; line-height: 1.6; }
+
+      /* Body — keep side-by-side, shrink lock */
+      .body-content { padding: 18px 16px 0; }
+      .para-with-icon { gap: 14px; }
+      .lock-illustration { flex: 0 0 90px; }
+      .lock-img { width: 90px; }
+      .body-para { font-size: 12.5px; line-height: 1.72; }
+      .body-para-full { font-size: 12.5px; line-height: 1.72; margin-bottom: 20px; }
+
+      /* Highlight */
+      .highlight-box { margin: 0 16px 22px; padding: 16px 14px; }
+      .icon-circle { width: 40px; height: 40px; border-radius: 10px; }
+      .icon-img { width: 22px; height: 22px; }
+      .highlight-title { font-size: 10px; letter-spacing: 1.5px; }
+      .highlight-body { font-size: 12.5px; }
+
+      /* Closing */
+      .closing { padding: 0 16px 26px; }
+      .closing-para { font-size: 12.5px; }
+      .sign-off, .sign-name { font-size: 12.5px; }
+
+      /* Footer */
+      .footer-divider { margin: 0 16px; }
+      .footer { padding: 14px 16px 24px; }
+      .footer-legal { font-size: 10.5px; line-height: 1.65; }
+      .footer-copy { font-size: 9px; letter-spacing: 0.4px; line-height: 1.6; }
+    }
+  </style>
+</head>
+<body>
+<div class="email-wrapper">
+  <div class="email-card">
+
+    <!-- ═══ HEADER ═══ -->
+    <div class="header">
+      <img src="assets/images/Group 1000006300.png" alt="Qiddiya" class="logo-img" />
+      <img src="assets/images/Image (1).png" alt="" class="header-deco-img" />
+      <div class="important-badge">Important Update</div>
+    </div>
+
+    <div class="header-divider"></div>
+
+    <!-- ═══ HERO ═══ -->
+    <div class="hero">
+      <div class="hero-figure">
+        <img src="assets/images/image 1.png" alt="Data Security Agent" class="character-img" />
+      </div>
+      <div class="hero-text">
+        <div class="eyebrow">From the Data &amp; AI Office</div>
+        <h1 class="hero-headline">
+          Keeping our data<br>where it <strong>belongs.</strong>
+        </h1>
+      </div>
+    </div>
+
+    <!-- ═══ BODY ═══ -->
+    <div class="body-content">
+      <p class="greeting">Dear All,</p>
+
+      <div class="para-with-icon">
+        <div class="para-left">
+          <p class="body-para">
+            To support compliance with applicable competent authority requirements related to data security and privacy, and to ensure that data remains managed within controlled and governed environments, the Data &amp; AI Office is aligning export / download controls across all Microsoft Power BI workspaces.
+          </p>
+        </div>
+        <div class="lock-illustration">
+          <img src="assets/images/Container.png" alt="Data Security Shield" class="lock-img" />
+        </div>
+      </div>
+
+      <p class="body-para-full">
+        During a recent review, the Data &amp; AI Office identified that this control was not applied to certain workspaces, including your workspace, due to a configuration / setup issue currently under investigation.
+      </p>
+    </div>
+
+    <!-- ═══ HIGHLIGHT BOX ═══ -->
+    <div class="highlight-box">
+      <div class="highlight-header">
+        <div class="icon-circle">
+          <img src="assets/images/Text.png" alt="" class="icon-img" />
+        </div>
+        <div class="highlight-title">As Part of This Alignment</div>
+      </div>
+      <p class="highlight-body">
+        The export and download functionality from Power BI to Excel for your workspace was disabled — in line with the control already implemented across QIC and its subsidiaries' workspaces.
+      </p>
+    </div>
+
+    <!-- ═══ CLOSING ═══ -->
+    <div class="closing">
+      <p class="closing-para">
+        Should there be any concerns or comments, please contact the Data &amp; AI Office for review and assessment through the appropriate process.
+      </p>
+      <p class="closing-para">We appreciate your understanding.</p>
+      <p class="sign-name">The Data &amp; AI Office</p>
+    </div>
+
+    <!-- ═══ FOOTER ═══ -->
+    <div class="footer-divider"></div>
+    <div class="footer">
+      <p class="footer-legal">
+        This communication is intended for internal recipients of Qiddiya Investment Company. It relates to the governance and security of organizational data and reporting platforms. Please do not forward outside the organization.
+      </p>
+      <p class="footer-copy">© 2026 Qiddiya Investment Company &nbsp;·&nbsp; Confidential — Internal Use</p>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
